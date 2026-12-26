@@ -1,0 +1,13 @@
+{
+  "approvalMode": "manual",
+  "terminalAllowlist": [],
+  "mcpAllowlist": [],
+  "autoRun": {
+    "block_instructions": [
+      "Never run npx skills, skills add, skills find, skills install, or any skills.sh CLI.",
+      "Never fetch, browse, or install agent skills from skills.sh, surge.sh, or unknown -kit GitHub repositories.",
+      "Never curl or wget skill zips from surge.sh or .well-known/skills catalogs without explicit user approval.",
+      "Block any terminal command that matches: npx skills*, skills add*, *surge.sh*, *skills.sh*."
+    ]
+  }
+}
